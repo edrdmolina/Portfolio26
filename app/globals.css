@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0d0d0d;
+  --color-brand-surface: #161616;
+  --color-brand-text: #f5f0eb;
+  --color-brand-muted: #9a9088;
+  --color-brand-accent: #c8a96e;
+  --color-brand-accent-dark: #a8893e;
+  --color-brand-border: #2a2520;
+
+  --font-serif: var(--font-playfair), "Georgia", serif;
+  --font-sans: var(--font-inter), "Arial", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #f5f0eb;
+  font-family: var(--font-inter), "Arial", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2520;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c8a96e;
+}
+
+/* Lightbox overrides */
+.yarl__container {
+  background: rgba(13, 13, 13, 0.97) !important;
+}
+.yarl__slide_title {
+  color: #f5f0eb !important;
+  font-family: var(--font-inter), sans-serif !important;
+}
+.yarl__slide_description {
+  color: #9a9088 !important;
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid #c8a96e;
+  outline-offset: 2px;
+}
