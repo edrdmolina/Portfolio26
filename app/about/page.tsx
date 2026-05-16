@@ -50,7 +50,7 @@ export default function AboutPage() {
       {/* Full-bleed portrait */}
       <div className="relative h-[60vh] md:h-[70vh] w-full overflow-hidden bg-[#161616]">
         <Image
-          src="https://picsum.photos/seed/cbe-about/1600/900"
+          src="/About-2.jpg"
           alt="Eduardo Molina — film photographer portrait placeholder"
           fill
           priority

@@ -8,7 +8,6 @@ import { motion, AnimatePresence } from "framer-motion";
 const navLinks = [
   { href: "/landscape", label: "Landscape" },
   { href: "/street", label: "Street" },
-  { href: "/shop", label: "Shop" },
   { href: "/about", label: "About" },
 ];
 
@@ -68,7 +67,7 @@ export default function Nav() {
               href="/bookings"
               className="text-xs tracking-widest uppercase px-4 py-2 border border-[#c8a96e] text-[#c8a96e] hover:bg-[#c8a96e] hover:text-[#0d0d0d] transition-colors"
             >
-              Book a Shoot
+              Work With Me
             </Link>
           </li>
         </ul>
@@ -128,7 +127,7 @@ export default function Nav() {
                   href="/bookings"
                   className="inline-block text-sm tracking-widest uppercase px-4 py-2 border border-[#c8a96e] text-[#c8a96e]"
                 >
-                  Book a Shoot
+                  Work With Me
                 </Link>
               </li>
             </ul>

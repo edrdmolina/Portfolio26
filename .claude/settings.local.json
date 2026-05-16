@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL -o /tmp/playfair.ttf \"https://github.com/google/fonts/raw/main/ofl/playfairdisplay/PlayfairDisplay%5Bwght%5D.ttf\")",
+      "Read(//tmp/**)",
+      "Bash(sips -h)"
+    ]
+  }
+}

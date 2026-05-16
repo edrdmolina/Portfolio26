@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 type HeroSectionProps = {
@@ -27,23 +28,54 @@ export default function HeroSection({
       />
 
       {/* Gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/60" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/20 to-black/70" />
 
-      {/* Wordmark */}
+      {/* Wordmark + intro */}
       {showWordmark && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center">
+        <div className="absolute inset-0 flex flex-col items-center justify-center px-6">
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.3, ease: "easeOut" }}
+            transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
             className="text-center"
           >
-            <h1 className="font-[family-name:var(--font-playfair)] text-[#f5f0eb] text-2xl md:text-4xl lg:text-5xl font-light tracking-[0.25em] uppercase mb-4">
+            <p className="font-[family-name:var(--font-playfair)] text-[#f5f0eb]/90 text-xs md:text-sm tracking-[0.4em] uppercase mb-2 drop-shadow-[0_2px_12px_rgba(0,0,0,0.7)]">
               colorblindexposures
-            </h1>
-            <p className="text-[#c8a96e] text-xs tracking-[0.4em] uppercase font-[family-name:var(--font-inter)]">
+            </p>
+            <p className="text-[#c8a96e] text-[10px] md:text-xs tracking-[0.5em] uppercase font-[family-name:var(--font-inter)] drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)]">
               Light up the darkness
             </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1, delay: 0.5, ease: "easeOut" }}
+            className="mt-10 md:mt-12 text-center max-w-2xl"
+          >
+            <div className="w-12 h-px bg-[#c8a96e] mx-auto mb-8" />
+            <h1 className="font-[family-name:var(--font-playfair)] text-[#f5f0eb] text-4xl md:text-6xl lg:text-7xl font-light mb-6 drop-shadow-[0_2px_16px_rgba(0,0,0,0.7)]">
+              Eduardo Molina
+            </h1>
+            <p className="text-[#f5f0eb]/85 text-sm md:text-base lg:text-lg leading-relaxed max-w-xl mx-auto drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
+              Film photographer shooting landscape, street, and editorial.
+              Available for editorial, couples, and brand work.
+            </p>
+
+            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+              <Link
+                href="/landscape"
+                className="text-xs tracking-widest uppercase px-8 py-4 border border-[#f5f0eb]/40 text-[#f5f0eb] hover:bg-[#f5f0eb] hover:text-[#0d0d0d] transition-colors"
+              >
+                View Work
+              </Link>
+              <Link
+                href="/bookings"
+                className="text-xs tracking-widest uppercase px-8 py-4 border border-[#c8a96e] text-[#c8a96e] hover:bg-[#c8a96e] hover:text-[#0d0d0d] transition-colors"
+              >
+                Work With Me
+              </Link>
+            </div>
           </motion.div>
         </div>
       )}

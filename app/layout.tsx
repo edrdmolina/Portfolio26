@@ -25,8 +25,8 @@ export const metadata: Metadata = {
     template: "%s | colorblindexposures",
   },
   description:
-    "Film photography by Eduardo Molina. Landscape, street, and editorial work shot on 35mm and medium format. Prints available.",
-  keywords: ["film photography", "analog photography", "Eduardo Molina", "landscape photography", "street photography", "prints"],
+    "Film photography by Eduardo Molina. Landscape, street, and editorial work shot on 35mm and medium format. Available for hire.",
+  keywords: ["film photography", "analog photography", "Eduardo Molina", "landscape photography", "street photography", "editorial photography", "couples photography"],
   authors: [{ name: "Eduardo Molina" }],
   creator: "Eduardo Molina",
   openGraph: {

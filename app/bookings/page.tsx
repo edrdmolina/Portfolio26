@@ -61,7 +61,7 @@ export default function BookingsPage() {
       {/* Hero */}
       <div className="relative h-[60vh] w-full overflow-hidden bg-[#161616]">
         <Image
-          src="https://picsum.photos/seed/cbe-bookings/1600/900"
+          src="/Booking.jpg"
           alt="Eduardo Molina on location — booking hero placeholder"
           fill
           priority
